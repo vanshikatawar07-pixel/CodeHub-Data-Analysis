@@ -1,0 +1,123 @@
+{
+    "users": [
+        {
+            "id": 1,
+            "name": "Amit Sharma",
+            "friends": [2, 3, 5],
+            "liked_pages": [101, 103, 105]
+        },
+        {
+            "id": 2,
+            "name": "Priya Verma",
+            "friends": [1, 4, 6],
+            "liked_pages": [102, 104]
+        },
+        {
+            "id": 3,
+            "name": "Rahul Singh",
+            "friends": [1, 5, 7],
+            "liked_pages": [101, 106, 108]
+        },
+        {
+            "id": 4,
+            "name": "Neha Gupta",
+            "friends": [2, 6, 8],
+            "liked_pages": [102, 107]
+        },
+        {
+            "id": 5,
+            "name": "Arjun Kumar",
+            "friends": [1, 3, 7, 9],
+            "liked_pages": [103, 105, 109]
+        },
+        {
+            "id": 6,
+            "name": "Ananya Singh",
+            "friends": [2, 4, 8, 10],
+            "liked_pages": [104, 106, 110]
+        },
+        {
+            "id": 7,
+            "name": "Rohan Mehta",
+            "friends": [3, 5, 9],
+            "liked_pages": [101, 108, 111]
+        },
+        {
+            "id": 8,
+            "name": "Kavya Sharma",
+            "friends": [4, 6, 10],
+            "liked_pages": [102, 107, 112]
+        },
+        {
+            "id": 9,
+            "name": "Aditya Verma",
+            "friends": [5, 7, 10],
+            "liked_pages": [103, 109, 113]
+        },
+        {
+            "id": 10,
+            "name": "Simran Kapoor",
+            "friends": [6, 8, 9],
+            "liked_pages": [104, 110, 114]
+        }
+    ],
+
+    "pages": [
+        {
+            "id": 101,
+            "name": "Python Developers Gurgaon"
+        },
+        {
+            "id": 102,
+            "name": "Data Science Community"
+        },
+        {
+            "id": 103,
+            "name": "Artificial Intelligence & ML"
+        },
+        {
+            "id": 104,
+            "name": "Web Development Hub"
+        },
+        {
+            "id": 105,
+            "name": "Competitive Programming"
+        },
+        {
+            "id": 106,
+            "name": "Cloud Computing India"
+        },
+        {
+            "id": 107,
+            "name": "Java Developers Community"
+        },
+        {
+            "id": 108,
+            "name": "Open Source Contributors"
+        },
+        {
+            "id": 109,
+            "name": "Cyber Security Enthusiasts"
+        },
+        {
+            "id": 110,
+            "name": "Machine Learning Engineers"
+        },
+        {
+            "id": 111,
+            "name": "React & Frontend Developers"
+        },
+        {
+            "id": 112,
+            "name": "DevOps & Automation"
+        },
+        {
+            "id": 113,
+            "name": "Blockchain Developers"
+        },
+        {
+            "id": 114,
+            "name": "UI/UX Designers & Developers"
+        }
+    ]
+}
